@@ -1,0 +1,15 @@
+{
+  "name": "InfoCoches",
+  "version": "1.0.0",
+  "description": "Proyecto web informativo sobre coches.",
+  "main": "public/index.html",
+  "scripts": {
+    "start": "http-server public"
+  },
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^0.12.3"
+  }
+}

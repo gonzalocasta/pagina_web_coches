@@ -1,0 +1,1 @@
+// Este archivo está destinado a contener scripts JavaScript, aunque no se utilizará en este proyecto ya que se especifica que no se usará JavaScript.

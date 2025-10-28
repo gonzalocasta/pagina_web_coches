@@ -1,0 +1,40 @@
+{
+  "fichas": [
+    {
+      "modelo": "Coche Modelo A",
+      "marca": "Marca A",
+      "anio": 2020,
+      "motor": "2.0L",
+      "potencia": "150 HP",
+      "transmision": "Automática",
+      "imagen": "assets/images/coche-modelo-a.jpg"
+    },
+    {
+      "modelo": "Coche Modelo B",
+      "marca": "Marca B",
+      "anio": 2021,
+      "motor": "1.5L",
+      "potencia": "120 HP",
+      "transmision": "Manual",
+      "imagen": "assets/images/coche-modelo-b.jpg"
+    },
+    {
+      "modelo": "Coche Modelo C",
+      "marca": "Marca C",
+      "anio": 2019,
+      "motor": "3.0L",
+      "potencia": "250 HP",
+      "transmision": "Automática",
+      "imagen": "assets/images/coche-modelo-c.jpg"
+    },
+    {
+      "modelo": "Coche Modelo D",
+      "marca": "Marca D",
+      "anio": 2022,
+      "motor": "2.5L",
+      "potencia": "200 HP",
+      "transmision": "Manual",
+      "imagen": "assets/images/coche-modelo-d.jpg"
+    }
+  ]
+}
